@@ -18,12 +18,6 @@ This dashboard was built using **Power BI** to provide insights into flight perf
 - Cancellation rate by day of the week
 - Overall flight status distribution (On-Time, Delayed, Canceled)
 
-## 🖼️ Dashboard Preview
-
-![Flight Overview Dashboard](images/dashboard.png)
-
-> Replace the image path above with a screenshot of your dashboard.
-
 ## 📈 Key Metrics
 
 - **Total Flights**
